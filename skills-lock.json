@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "skills": {
+    "android-debug-bridge": {
+      "source": "trancee/skills",
+      "commit": "20a9aee9306ce52c87262620c1ba2f84ec7c9d82",
+      "sourceType": "github",
+      "skillPath": "android-debug-bridge/SKILL.md",
+      "computedHash": "44f5e4d738b23b2061f07da6ec23860c06090e241befc8a2df289eaa7e7eac1d"
+    },
+    "android-material3-compose": {
+      "source": "trancee/skills",
+      "commit": "20a9aee9306ce52c87262620c1ba2f84ec7c9d82",
+      "sourceType": "github",
+      "skillPath": "android-material3-compose/SKILL.md",
+      "computedHash": "6032d4aff17dd6a3566085fe66757f94de003c56c4ff6be989ebaae00a2ccd81"
+    },
+    "kotlin-api-reference": {
+      "source": "trancee/skills",
+      "commit": "20a9aee9306ce52c87262620c1ba2f84ec7c9d82",
+      "sourceType": "github",
+      "skillPath": "kotlin-api-reference/SKILL.md",
+      "computedHash": "9143f5926e99df85e985963ff72e8bc361e711512dfcf3be80fc6a015ebed5fa"
+    },
+    "kotlin-coroutines": {
+      "source": "trancee/skills",
+      "commit": "20a9aee9306ce52c87262620c1ba2f84ec7c9d82",
+      "sourceType": "github",
+      "skillPath": "kotlin-coroutines/SKILL.md",
+      "computedHash": "cf294e8a7f203d153b49f8b9e714d114ea66ac6f0e631be196e8e7d33a4bf895"
+    },
+    "kotlin-development": {
+      "source": "trancee/skills",
+      "commit": "20a9aee9306ce52c87262620c1ba2f84ec7c9d82",
+      "sourceType": "github",
+      "skillPath": "kotlin-development/SKILL.md",
+      "computedHash": "cc1224d728b51a537254def1cfaa43a834cee67c2c081b4879a1709c90fad99a"
+    }
+  }
+}
