@@ -70,6 +70,13 @@ fun SettingsRoute(
     val snackbar = remember { SnackbarHostState() }
     var confirmUnpair by rememberSaveable { mutableStateOf(false) }
 
+    val enableBluetooth = rememberLauncherForActivityResult(
+        ActivityResultContracts.StartActivityForResult(),
+    ) { result ->
+        if (result.resultCode == Activity.RESULT_OK) viewModel.startScan() else {
+            viewModel.reportError("Bluetooth sigue desactivado")
+        }
+    }
     val permissionsLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions(),
     ) { grants ->
@@ -79,13 +86,6 @@ fun SettingsRoute(
             enableBluetooth.launch(Intent(BluetoothAdapter.ACTION_REQUEST_ENABLE))
         } else {
             viewModel.reportError("Concede los permisos Bluetooth para buscar la pulsera")
-        }
-    }
-    val enableBluetooth = rememberLauncherForActivityResult(
-        ActivityResultContracts.StartActivityForResult(),
-    ) { result ->
-        if (result.resultCode == Activity.RESULT_OK) viewModel.startScan() else {
-            viewModel.reportError("Bluetooth sigue desactivado")
         }
     }
     val notificationPermission = rememberLauncherForActivityResult(
