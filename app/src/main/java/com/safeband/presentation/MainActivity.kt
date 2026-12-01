@@ -4,7 +4,6 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-<<<<<<< HEAD
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Favorite
@@ -34,9 +33,6 @@ import com.safeband.presentation.heartrate.HeartRateScreen
 import com.safeband.presentation.heartrate.HeartRateViewModel
 import com.safeband.presentation.history.HistoryRoute
 import com.safeband.presentation.settings.SettingsRoute
-=======
-import androidx.compose.material3.Text
->>>>>>> dc207ed (feat: error compilaction)
 import com.safeband.presentation.theme.SafeBandTheme
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -47,18 +43,13 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             SafeBandTheme {
-<<<<<<< HEAD
                 SafeBandApp()
-=======
-                Text("SafeBand")
->>>>>>> dc207ed (feat: error compilaction)
             }
         }
     }
 
     companion object {
-<<<<<<< HEAD
-        const val EXTRA_FALL_KEY = "extra_fall_key"
+        const val EXTRA_FALL_KEY = "com.safeband.extra.FALL_KEY"
     }
 }
 
@@ -130,8 +121,3 @@ private val NavigationDestination.entries: List<NavigationDestination>
         NavigationDestination(MainDestination.Contacts, Icons.Filled.People, R.string.nav_contacts),
         NavigationDestination(MainDestination.Settings, Icons.Filled.Settings, R.string.nav_settings),
     )
-=======
-        const val EXTRA_FALL_KEY = "com.safeband.extra.FALL_KEY"
-    }
-}
->>>>>>> dc207ed (feat: error compilaction)
