@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SafeBand</string>
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_heart">Pulso</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_contacts">Contactos</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="notification_channel_monitoring">Monitorización de la pulsera</string>
+    <string name="notification_channel_emergency">Alertas importantes</string>
+    <string name="notification_channel_emergency_description">Caídas y frecuencia cardíaca fuera de los límites configurados</string>
+    <string name="fall_notification_title">Posible caída detectada</string>
+    <string name="fall_notification_content">Evento a las %1$s. Abre SafeBand para confirmar o pedir ayuda.</string>
+    <string name="heart_rate_high_notification">Frecuencia cardíaca alta</string>
+    <string name="heart_rate_low_notification">Frecuencia cardíaca baja</string>
+    <string name="heart_rate_notification_content">%1$d BPM en lecturas consecutivas. Verifica el estado de la persona.</string>
+</resources>

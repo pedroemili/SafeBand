@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.SafeBand" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/safeband_background</item>
+        <item name="android:colorAccent">@color/safeband_primary</item>
+    </style>
+</resources>
